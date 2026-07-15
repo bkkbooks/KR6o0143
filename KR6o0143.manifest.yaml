@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0143/v1
 canonical_location: https://kanripo.org/bkk/KR6o0143/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 密跡力士大權神王經偈頌
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6o0143_000.yaml, hash: 'sha256:8a510196fad63da0cd8f04d96b8c77a301a4a1f840bb3faf7898f396da33f14f'}
-  - {seq: 1, filename: KR6o0143_001.yaml, hash: 'sha256:dc5d95b5993218f9f945e8f4dd1ac56b4a87cb8cb76217da24677eef44058633'}
+  - {seq: 0, filename: KR6o0143_000.yaml, hash: 'sha256:cc45005b1475bf2c9322edccc7660c4a5ec81c223686c8652baa7a2fa55e8183'}
+  - {seq: 1, filename: KR6o0143_001.yaml, hash: 'sha256:76ea659c0fcfae6a7f054bb5a712f9fdea50b93fa8a322afcbf86d3158f4dd81'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0143_000.markers.yaml, hash: 'sha256:6461901713432ef57b5d19daa85d701b4ec9c100e7a19417af447c579082b4b8'}
-  - {seq: 1, role: markers, filename: assets/KR6o0143_001.markers.yaml, hash: 'sha256:f25a11c1a4956c886448ed47c3fbbc8e4c0bbf14c4d00055edf45e8fc8a30c88'}
+  - {seq: 0, role: markers, filename: assets/KR6o0143_000.markers.yaml, hash: 'sha256:ccb364f2620eb5dd8991b1a058d991b06ea6d82b104c792d1058e1992512dc8d'}
+  - {seq: 1, role: markers, filename: assets/KR6o0143_001.markers.yaml, hash: 'sha256:fed1062a695dd6a4b5128e2637da908a3aff486939f32e77806cc37d54ca462f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,4 +47,7 @@ table_of_contents:
   label: 密跡力士大權神王經偈頌
   type: juan
   level: 1
-hash: sha256:740b13b1c39f30d466bbc063196569e7ce77127f4f2000a5ded0de0ae4d63c7a
+hash: sha256:2693a57e737a005ecb3cc141195fcdcd5de1e5f6ff2fe0902b963c170d7d3930
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
