@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6o0143_000-T.yaml, hash: 'sha256:8a510196fad63da0cd8f04d96b8c77a301a4a1f840bb3faf7898f396da33f14f'}
+  - {seq: 0, filename: KR6o0143_000-T.yaml, hash: 'sha256:ed69aa25b395a1269a33e59a80d134413dc22d4bf8c83a297d767ef3336dfc21'}
   - {seq: 1, filename: KR6o0143_001-T.yaml, hash: 'sha256:dc5d95b5993218f9f945e8f4dd1ac56b4a87cb8cb76217da24677eef44058633'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0143_000-T.markers.yaml, hash: 'sha256:8f8f44aa192afea566d0ced8ace220a73172a4438f9292be71718a101acccb36'}
+  - {seq: 0, role: markers, filename: assets/KR6o0143_000-T.markers.yaml, hash: 'sha256:6c29ce001f62dd35426f59566daac156bef9b35bc5f14b1e485997d88fbe05f0'}
   - {seq: 1, role: markers, filename: assets/KR6o0143_001-T.markers.yaml, hash: 'sha256:ebc3a4df7dd8b3c671b16296ece6598216f05fe33eb559728cfb44ec5dd157a5'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6o0143_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -45,4 +45,4 @@ table_of_contents:
   label: 密跡力士大權神王經偈頌
   type: juan
   level: 1
-hash: sha256:cc944eb71cca6bde80ab00eec2574cf2b145303e9ced8f2d7866e7f432abb4be
+hash: sha256:4dd07b2c0ae9abae8fb34584979be92633f629a949b64114d782fa63d23f770a

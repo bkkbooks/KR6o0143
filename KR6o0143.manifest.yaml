@@ -21,17 +21,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6o0143_000.yaml, hash: 'sha256:cc45005b1475bf2c9322edccc7660c4a5ec81c223686c8652baa7a2fa55e8183'}
+  - {seq: 0, filename: KR6o0143_000.yaml, hash: 'sha256:3af21b2e8f3a6e2f53cf5576a6a87f9aca34ebe1f3bbb89f504e637ad5e50c64'}
   - {seq: 1, filename: KR6o0143_001.yaml, hash: 'sha256:76ea659c0fcfae6a7f054bb5a712f9fdea50b93fa8a322afcbf86d3158f4dd81'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0143_000.markers.yaml, hash: 'sha256:ccb364f2620eb5dd8991b1a058d991b06ea6d82b104c792d1058e1992512dc8d'}
+  - {seq: 0, role: markers, filename: assets/KR6o0143_000.markers.yaml, hash: 'sha256:26c44361cad5b9e347ad26b3039b03ec514e6fff644eb36de3fbd808d7e87c85'}
   - {seq: 1, role: markers, filename: assets/KR6o0143_001.markers.yaml, hash: 'sha256:fed1062a695dd6a4b5128e2637da908a3aff486939f32e77806cc37d54ca462f'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6o0143_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
   label: 密跡力士大權神王經偈頌
   type: juan
   level: 1
-hash: sha256:2693a57e737a005ecb3cc141195fcdcd5de1e5f6ff2fe0902b963c170d7d3930
+hash: sha256:4a38c53b1a00cb171fe1270c836986bea854e3e0168f9de01eec76c717603442
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
